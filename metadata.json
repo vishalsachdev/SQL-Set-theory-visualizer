@@ -1,0 +1,5 @@
+{
+  "name": "SQL Set Theory Visualizer",
+  "description": "An interactive educational tool for business students to understand SQL Joins through Set Theory and Venn Diagrams, featuring an AI tutor.",
+  "requestFramePermissions": []
+}
